@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.68.0"
+  version: "0.69.0"
 
 package:
   name: feast
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/feast/feast-${{ version }}.tar.gz
-  sha256: 4692456f57205ff32b2e3eb4aca27770960c116c32cc63f1bd57a10cf525c849
+  sha256: e03e969696205a11ac0a6b0d0b2294135edb76cb82a94db0bc313a2f6f62255c
 
 build:
   number: 0
